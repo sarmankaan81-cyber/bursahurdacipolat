@@ -2618,7 +2618,7 @@
    "name": "Büyükorhan hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-buyukorhan-hurdaci.html",
-   "description": "Samanlık ve bodrumlarda biriken karışık metali türlerine ayırarak Büyükorhan'da değerlendirme.",
+   "description": "Hurdacı Polat, Büyükorhan'da samanlık ve bodrumda biriken karışık metali türüne ayırarak değerlendiren bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -2630,6 +2630,41 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-buyukorhan-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-buyukorhan-hurdaci.html",
+   "name": "Büyükorhan Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-buyukorhan-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-09"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bursahurdacipolat.com.tr/#yazar",
+   "name": "Polat",
+   "jobTitle": "Hurdacı Polat'ın sahibi",
+   "worksFor": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "description": "15 yıldır Bursa'da metal hurda alımı yapıyor.",
+   "knowsAbout": [
+    "Demir hurdası",
+    "Bakır hurdası",
+    "Alüminyum hurdası",
+    "Krom (paslanmaz) hurdası",
+    "Beyaz eşya hurdası",
+    "Hurda metal sınıflandırma"
+   ]
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-buyukorhan-hurdaci.html#breadcrumblist",
@@ -2740,16 +2775,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-buyukorhan-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-buyukorhan-hurdaci.html",
-   "dateModified": "2026-11-09",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-cinko-hurda-fiyatlari.html#sayfa",
@@ -4153,7 +4178,7 @@
    "name": "Gemlik hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-gemlik-hurdaci.html",
-   "description": "Liman, depo ve zeytinlik köylerinden kıyı evlerine, Gemlik'te metal hurda için ön görüşme.",
+   "description": "Hurdacı Polat, Gemlik'in liman, depo, zeytinlik ve kıyı evlerinden çıkan metal hurda için görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -4165,6 +4190,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-gemlik-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-gemlik-hurdaci.html",
+   "name": "Gemlik Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-gemlik-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-gemlik-hurdaci.html#breadcrumblist",
@@ -4261,16 +4303,6 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-gemlik-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-gemlik-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-geri-donusum-hurda.html#makale",
    "@type": "Article",
    "headline": "Bursa'da Geri Dönüşüm ve Hurda Metal: Evden Sanayiye",
@@ -4357,7 +4389,7 @@
    "name": "Gürsu hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-gursu-hurdaci.html",
-   "description": "Bahçeli evlerden yeni apartmanlara ve üretim tesislerine, Yıldırım'ın komşusu Gürsu'da metal hurda.",
+   "description": "Hurdacı Polat, komşu ilçe Yıldırım'dan Gürsu'nun bahçe, apartman ve üretim tesislerindeki metal hurdayı alan bir hurdacıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -4369,6 +4401,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-gursu-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-gursu-hurdaci.html",
+   "name": "Gürsu Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-gursu-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-gursu-hurdaci.html#breadcrumblist",
@@ -4465,22 +4514,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-gursu-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-gursu-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "Harmancık hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html",
-   "description": "Bursa'nın uzak köşesinde birikmiş hurdanın toplu ve önceden konuşulmuş değerlendirmesi.",
+   "description": "Hurdacı Polat, Harmancık'ta birikmiş metal hurdayı önceden konuşarak toplu değerlendiren bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -4492,6 +4531,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html",
+   "name": "Harmancık Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html#breadcrumblist",
@@ -4594,16 +4650,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-harmancik-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-hurda-alimi.html#webpage",
@@ -5032,7 +5078,7 @@
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
-   "dateModified": "2026-11-26"
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-ilceleri-hurdaci.html#hizmet",
@@ -5288,7 +5334,7 @@
    "name": "İnegöl hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-inegol-hurdaci.html",
-   "description": "Mobilya atölyelerinin kesinti, yay, mekanizma ve eski makineleri ile İnegöl hanelerinin hurdası.",
+   "description": "Hurdacı Polat, İnegöl'de mobilya atölyesi, sanayi ve evlerden çıkan metal hurdayı alan bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -5300,6 +5346,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-inegol-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-inegol-hurdaci.html",
+   "name": "İnegöl Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-inegol-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-inegol-hurdaci.html#breadcrumblist",
@@ -5412,22 +5475,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-inegol-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-inegol-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "İznik hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html",
-   "description": "Tarihi dokuya saygılı hurda değerlendirmesi: çini atölyeleri, göl köyleri ve İznik'in yeni mahalleleri.",
+   "description": "Hurdacı Polat, İznik'in çini atölyeleri, göl köyleri ve evlerinden çıkan metal hurda için görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -5439,6 +5492,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html",
+   "name": "İznik Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html#breadcrumblist",
@@ -5541,16 +5611,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-iznik-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-kablo-hurdasi-alan.html#sayfa",
@@ -6084,7 +6144,7 @@
    "name": "Karacabey hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-karacabey-hurdaci.html",
-   "description": "Büyük çiftlik ekipmanı, gıda işleme tesisleri ve sahil köyleriyle Karacabey'de hurda planlaması.",
+   "description": "Hurdacı Polat, Karacabey'in çiftlik, gıda tesisi ve sahil köylerinden çıkan metal hurda için görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -6096,6 +6156,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-karacabey-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-karacabey-hurdaci.html",
+   "name": "Karacabey Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-karacabey-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-09"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-karacabey-hurdaci.html#breadcrumblist",
@@ -6206,16 +6283,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-karacabey-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-karacabey-hurdaci.html",
-   "dateModified": "2026-11-09",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-karbur-vidia-hurdasi-alan.html#makale",
@@ -6445,7 +6512,7 @@
    "name": "Keles hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-keles-hurdaci.html",
-   "description": "Yayla evleri, ahırlar ve orman işlerinden çıkan metal için mevsime göre planlanan Keles görüşmeleri.",
+   "description": "Hurdacı Polat, Keles'te yayla evi, ahır ve orman işinden çıkan metal hurda için mevsime göre görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -6457,6 +6524,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-keles-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-keles-hurdaci.html",
+   "name": "Keles Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-keles-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-09"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-keles-hurdaci.html#breadcrumblist",
@@ -6569,22 +6653,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-keles-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-keles-hurdaci.html",
-   "dateModified": "2026-11-09",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "Kestel hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html",
-   "description": "İnegöl yolu üzerindeki sanayi koridoru ve Uludağ eteklerindeki köylerle Kestel'de hurda görüşmesi.",
+   "description": "Hurdacı Polat, Kestel'de sanayi, ev ve köylerden çıkan metal hurdayı kilogram fiyatıyla alan bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -6601,6 +6675,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html",
+   "name": "Kestel Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html#videoobject",
@@ -6710,16 +6801,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-kestel-hurdaci.html",
-   "dateModified": "2026-11-26",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-kompozit-panel-hurdasi-alan.html#makale",
@@ -7533,7 +7614,7 @@
    "name": "Mudanya hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-mudanya-hurdaci.html",
-   "description": "Yazlıklar, sahil işletmeleri ve Tirilye köyleri: deniz havasında yıpranan metallerin Mudanya'daki değerlendirmesi.",
+   "description": "Hurdacı Polat, Mudanya'da yazlık, sahil işletmesi ve Tirilye köylerinden çıkan metal hurdayı alan bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -7545,6 +7626,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-mudanya-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-mudanya-hurdaci.html",
+   "name": "Mudanya Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-mudanya-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-mudanya-hurdaci.html#breadcrumblist",
@@ -7649,22 +7747,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-mudanya-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-mudanya-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "Mustafakemalpaşa hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html",
-   "description": "Sulama pompaları, mandıra ekipmanı ve çarşı esnafıyla Mustafakemalpaşa'da metal hurda değerlendirme.",
+   "description": "Hurdacı Polat, Mustafakemalpaşa'da sulama pompası, mandıra ekipmanı ve esnaf hurdası için görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -7676,6 +7764,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html",
+   "name": "Mustafakemalpaşa Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html#breadcrumblist",
@@ -7788,22 +7893,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-mustafakemalpasa-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "Nilüfer hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html",
-   "description": "Site yönetimleri, Görükle'deki öğrenci evleri ve yenilenen iş yerleri için Nilüfer'de hurda değerlendirme.",
+   "description": "Hurdacı Polat, Nilüfer'de site yönetimi, öğrenci evi ve iş yerlerinden çıkan metal hurdayı kilogram fiyatıyla alan bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -7815,6 +7910,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html",
+   "name": "Nilüfer Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html#breadcrumblist",
@@ -7903,22 +8015,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-nilufer-hurdaci.html",
-   "dateModified": "2026-11-09",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "Orhaneli hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html",
-   "description": "Dağ köylerinin soba, bakır kap ve orman ekipmanı hurdası için Orhaneli'de planlı görüşme.",
+   "description": "Hurdacı Polat, Orhaneli'nin dağ köylerinden çıkan soba, bakır kap ve orman ekipmanı hurdası için görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -7930,6 +8032,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html",
+   "name": "Orhaneli Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html#breadcrumblist",
@@ -8034,22 +8153,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-orhaneli-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "Orhangazi hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html",
-   "description": "İznik Gölü kıyısındaki tarım ve Bursa–Yalova yolu üzerindeki sanayiden çıkan Orhangazi hurdası.",
+   "description": "Hurdacı Polat, Orhangazi'de tarım ve sanayiden çıkan metal hurda için görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -8061,6 +8170,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html",
+   "name": "Orhangazi Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html#breadcrumblist",
@@ -8155,16 +8281,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-orhangazi-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-osb-hurda-alimi.html#webpage",
@@ -8330,7 +8446,7 @@
    "name": "Osmangazi hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-osmangazi-hurdaci.html",
-   "description": "Tarihi çarşıdan sanayiye yakın mahallelere, Osmangazi'nin dükkan ve konutlarından çıkan metal hurda.",
+   "description": "Hurdacı Polat, Osmangazi'nin çarşı dükkânı, apartman ve sanayisinden çıkan metal hurdayı kilogram fiyatıyla alan bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -8342,6 +8458,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-osmangazi-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-osmangazi-hurdaci.html",
+   "name": "Osmangazi Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-osmangazi-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-osmangazi-hurdaci.html#breadcrumblist",
@@ -8444,16 +8577,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-osmangazi-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-osmangazi-hurdaci.html",
-   "dateModified": "2026-11-22",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-sanayi-hurdaci.html#webpage",
@@ -8915,7 +9038,7 @@
    "name": "Yenişehir hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-yenisehir-hurdaci.html",
-   "description": "Ovanın tarım makineleri, sera iskeletleri ve tarıma dayalı işletmeleriyle Yenişehir'de hurda.",
+   "description": "Hurdacı Polat, Yenişehir ovasının tarım makinesi, sera iskeleti ve işletme hurdası için görüşen bir Bursa hurdacısıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -8927,6 +9050,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-yenisehir-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-yenisehir-hurdaci.html",
+   "name": "Yenişehir Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-yenisehir-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-21"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-yenisehir-hurdaci.html#breadcrumblist",
@@ -9039,22 +9179,12 @@
    ]
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-yenisehir-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-yenisehir-hurdaci.html",
-   "dateModified": "2026-11-21",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html#hizmet",
    "@type": "Service",
    "name": "Yıldırım hurda alımı",
    "serviceType": "Metal hurda alımı",
    "url": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html",
-   "description": "Kendi mahallemiz: Kazım Karabekir'deki adresimizden Yıldırım'ın apartman, atölye ve dükkanlarındaki hurda için görüşüyoruz.",
+   "description": "Hurdacı Polat, Yıldırım'ın Kazım Karabekir Mahallesi'nde, apartman, atölye ve dükkânlardan çıkan metal hurdayı alan bir hurdacıdır.",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
@@ -9066,6 +9196,23 @@
      "name": "Bursa"
     }
    }
+  },
+  {
+   "@id": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html#sayfa",
+   "@type": "WebPage",
+   "url": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html",
+   "name": "Yıldırım Hurdacı",
+   "inLanguage": "tr-TR",
+   "about": {
+    "@id": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html#hizmet"
+   },
+   "author": {
+    "@id": "https://bursahurdacipolat.com.tr/#yazar"
+   },
+   "publisher": {
+    "@id": "https://bursahurdacipolat.com.tr/#isletme"
+   },
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html#breadcrumblist",
@@ -9160,16 +9307,6 @@
      }
     }
    ]
-  },
-  {
-   "@id": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html#sayfa",
-   "@type": "WebPage",
-   "url": "https://bursahurdacipolat.com.tr/bursa-yildirim-hurdaci.html",
-   "dateModified": "2026-11-20",
-   "inLanguage": "tr-TR",
-   "about": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   }
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/bursada-en-yakin-hurdaci-nasil-bulunur.html#makale",
@@ -9680,7 +9817,7 @@
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
-   "dateModified": "2026-11-28"
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/hakkimizda.html#aboutpage",
@@ -11337,24 +11474,6 @@
    "dateModified": "2026-11-22"
   },
   {
-   "@id": "https://bursahurdacipolat.com.tr/#yazar",
-   "@type": "Person",
-   "name": "Polat",
-   "jobTitle": "Hurdacı Polat'ın sahibi",
-   "worksFor": {
-    "@id": "https://bursahurdacipolat.com.tr/#isletme"
-   },
-   "description": "15 yıldır Bursa'da metal hurda alımı yapıyor.",
-   "knowsAbout": [
-    "Demir hurdası",
-    "Bakır hurdası",
-    "Alüminyum hurdası",
-    "Krom (paslanmaz) hurdası",
-    "Beyaz eşya hurdası",
-    "Hurda metal sınıflandırma"
-   ]
-  },
-  {
    "@id": "https://bursahurdacipolat.com.tr/#yol",
    "@type": "BreadcrumbList",
    "itemListElement": [
@@ -11707,7 +11826,7 @@
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
-   "dateModified": "2026-11-28"
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/makaleler.html#collectionpage",
