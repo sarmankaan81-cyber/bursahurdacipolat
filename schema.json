@@ -4909,7 +4909,7 @@
      "name": "Bursa Hurda Pazarı şu an açık mı?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "13 Haziran 2026'da Panayır'da yeniden açıldı ve 12 Kasım 2026 itibarıyla kapandığına dair bir haber yok. Gitmeden önce yerel haberleri ve belediye duyurularını kontrol edin."
+      "text": "13 Haziran 2026'da Panayır'da yeniden açıldı; 24 Eylül 2026 tarihli haberde de adres Panayır'dı. 29 Kasım 2026'da kapandığına dair bir haber bulamadık. Gitmeden önce yerel haberleri ve belediye duyurularını kontrol edin."
      }
     },
     {
@@ -4949,7 +4949,7 @@
      "name": "Bit Pazarı ile Bursa Hurda Pazarı aynı yer mi?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Evet. Bursa'da ikisi de aynı hafta sonu pazarı için kullanılan adlardır."
+      "text": "Halk arasında ikisi çoğunlukla aynı hafta sonu pazarı için kullanılır. Ancak haritada \"Bursa Bit Pazarı\" adıyla Küçükbalıklı Mahallesi'nde ayrı bir kayıt da var; hafta sonu pazarı için Panayır'a bakın."
      }
     },
     {
@@ -11471,7 +11471,7 @@
    "breadcrumb": {
     "@id": "https://bursahurdacipolat.com.tr/#yol"
    },
-   "dateModified": "2026-11-22"
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/#yol",
@@ -11836,7 +11836,7 @@
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    },
-   "dateModified": "2026-11-22"
+   "dateModified": "2026-11-29"
   },
   {
    "@id": "https://bursahurdacipolat.com.tr/makaleler.html#itemlist",
