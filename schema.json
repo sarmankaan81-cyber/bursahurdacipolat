@@ -962,7 +962,7 @@
    "name": "Bursa Akü Hurda Fiyatları",
    "url": "https://bursahurdacipolat.com.tr/bursa-aku-hurda-fiyatlari.html",
    "description": "Otomobil, kamyon ve UPS aküleri için güncel kilogram fiyatı; atık akünün güvenli saklanması ve taşınması.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -976,7 +976,7 @@
    "@type": "Service",
    "name": "Akü hurdası alımı",
    "serviceType": "Akü hurdası alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo akü hurdası 35 TL alınıyor; 3 sınıfın hepsinde fiyat aynı.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo akü hurdası 35 TL alınıyor; 3 sınıfın hepsinde fiyat aynı.",
    "url": "https://bursahurdacipolat.com.tr/bursa-aku-hurda-fiyatlari.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -1058,7 +1058,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-aku-hurda-fiyatlari.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -1400,7 +1400,7 @@
    "name": "Bursa Alüminyum Hurda Fiyatı",
    "url": "https://bursahurdacipolat.com.tr/bursa-aluminyum-hurda-fiyatlari.html",
    "description": "Profil, levha, döküm, jant, mutfak alüminyumu, kutu ve talaş için güncel kilogram fiyatı ve sınıf skalası.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -1414,7 +1414,7 @@
    "@type": "Service",
    "name": "Alüminyum hurda alımı",
    "serviceType": "Alüminyum hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo alüminyum hurdası 80–135 TL arasında alınıyor: alüminyum jant 135 TL/kg, profil (doğrama) 130 TL/kg, alüminyum talaşı 80 TL/kg.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo alüminyum hurdası 80–135 TL arasında alınıyor: alüminyum jant 135 TL/kg, profil (doğrama) 130 TL/kg, alüminyum talaşı 80 TL/kg.",
    "url": "https://bursahurdacipolat.com.tr/bursa-aluminyum-hurda-fiyatlari.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -1496,7 +1496,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-aluminyum-hurda-fiyatlari.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -1538,6 +1538,14 @@
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "1 kilo alüminyum hurda kaç TL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo alüminyum hurdası 80–135 TL arasında alınıyor: alüminyum jant 135 TL/kg, profil (doğrama) 130 TL/kg, alüminyum talaşı 80 TL/kg. Profil 130 TL/kg, levha 120 TL/kg, döküm 110 TL/kg, jant 135 TL/kg, mutfak alüminyumu 105 TL/kg (30 Kasım 2026). Kesin rakam temizliğe ve miktara göre belirlenir."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Camlı alüminyum doğramanın fiyatı nasıl hesaplanır?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -1549,7 +1557,7 @@
      "name": "Alüminyum jant ile çelik jant aynı fiyattan mı gider?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Hayır. Alüminyum jant ayrı bir alüminyum sınıfıdır; çelik jant ise demir grubuna girer."
+      "text": "Hayır. Alüminyum jant 135 TL/kg ile ayrı bir sınıftır (30 Kasım 2026); çelik jant ise demir grubuna girer."
      }
     },
     {
@@ -1589,7 +1597,7 @@
      "name": "Alüminyum kutu hurdası ne kadar?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "İçecek kutuları skalada ayrı satırdadır. Kutuları boşaltıp ezerek torbaya doldurmak taşımayı kolaylaştırır; içinde sıvı, sigara izmariti ya da plastik kalmamasına dikkat edin."
+      "text": "İçecek kutusu 90 TL/kg (30 Kasım 2026). Kutuları boşaltıp ezerek torbaya doldurmak taşımayı kolaylaştırır; içinde sıvı, sigara izmariti ya da plastik kalmamasına dikkat edin."
      }
     },
     {
@@ -1782,7 +1790,7 @@
    "name": "Bursa Bakır Hurda Fiyatı: 1 Kilo Bakır Kaç TL?",
    "url": "https://bursahurdacipolat.com.tr/bursa-bakir-hurda-fiyatlari.html",
    "description": "Soyulmuş parlak bakır, boru, sargı ve karışık bakır için güncel kilogram fiyatı, sınıf farkları ve hazırlık önerileri.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -1796,7 +1804,7 @@
    "@type": "Service",
    "name": "Bakır hurda alımı",
    "serviceType": "Bakır hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo bakır hurdası 580–640 TL arasında alınıyor: soyma bakır (soyulmuş parlak tel) 640 TL/kg, yanma bakır 610 TL/kg, kırkambar (karışık) bakır 580 TL/kg.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo bakır hurdası 580–640 TL arasında alınıyor: soyma bakır (soyulmuş parlak tel) 640 TL/kg, yanma bakır 610 TL/kg, kırkambar (karışık) bakır 580 TL/kg.",
    "url": "https://bursahurdacipolat.com.tr/bursa-bakir-hurda-fiyatlari.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -1878,7 +1886,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-bakir-hurda-fiyatlari.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -1923,7 +1931,7 @@
      "name": "1 kilo bakır kaç TL?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo bakır hurdası 580–640 TL arasında alınıyor: soyma bakır (soyulmuş parlak tel) 640 TL/kg, yanma bakır 610 TL/kg, kırkambar (karışık) bakır 580 TL/kg. Bakırın sınıfına göre değişir. Soyulmuş parlak bakır, boru, sargı ve karışık bakırın güncel kilogram fiyatları bu sayfadaki skalada, güncelleme tarihiyle yer alır."
+      "text": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo bakır hurdası 580–640 TL arasında alınıyor: soyma bakır (soyulmuş parlak tel) 640 TL/kg, yanma bakır 610 TL/kg, kırkambar (karışık) bakır 580 TL/kg. Soyma bakır 640 TL/kg, yanma bakır 610 TL/kg, kırkambar (karışık) bakır 580 TL/kg (30 Kasım 2026). Kesin rakam hurdanın temizliğine ve miktarına göre belirlenir."
      }
     },
     {
@@ -1947,7 +1955,7 @@
      "name": "Klimadan çıkan bakır boru hangi sınıfta?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Temiz ve yalıtımı alınmış boruyu kalın bakır sınıfında değerlendiriyoruz. Üzerinde lehim ve rakor varsa onları sökmenizi öneririz."
+      "text": "Boru için listede ayrı satır yoktur; temizliğine göre değerlendiriyoruz. Yalıtımını alın, lehim ve rakor varsa sökün."
      }
     },
     {
@@ -1971,7 +1979,7 @@
      "name": "Soyma bakır hurdası nedir?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Kablonun izolasyonu soyularak çıkarılan parlak, oksitsiz bakır teldir. Skalamızda soyulmuş parlak bakır tel satırına karşılık gelir ve bakırın en yüksek değerli sınıfıdır."
+      "text": "Kablonun izolasyonu soyularak çıkarılan parlak, oksitsiz bakır teldir. Skalamızda bakırın en yüksek değerli sınıfıdır: 640 TL/kg (30 Kasım 2026)."
      }
     },
     {
@@ -1979,7 +1987,7 @@
      "name": "Bakır boru hurdası ne kadar?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Bakır boruyu kalın bakır satırında değerlendiriyoruz. Üzerindeki lehim, pirinç rakor ve yalıtım köpüğü ne kadar temizlenirse boru o kadar temiz sınıfta kalır."
+      "text": "Boru için listede ayrı satır yoktur. 30 Kasım 2026 itibarıyla bakır sınıflarımız 580 TL/kg ile 640 TL/kg arasındadır; borunun yeri lehim, rakor ve yalıtımdan ne kadar temizlendiğine göre belirlenir."
      }
     },
     {
@@ -1987,7 +1995,7 @@
      "name": "Lama bakır nedir?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Elektrik panolarında ve trafo bağlantılarında kullanılan düz şerit ya da bara biçimindeki bakırdır. Kalın bakır grubunda yer alır; üzerindeki vida, izolatör ve kalay kaplamanın durumu değerlendirmeyi etkiler."
+      "text": "Elektrik panolarında ve trafo bağlantılarında kullanılan düz şerit ya da bara biçimindeki bakırdır. Listede ayrı satırı yoktur; üzerindeki vida, izolatör ve kalay kaplamanın durumu değerlendirmeyi etkiler."
      }
     },
     {
@@ -2172,7 +2180,7 @@
    "name": "Bursa Beyaz Eşya Hurda Fiyatı",
    "url": "https://bursahurdacipolat.com.tr/bursa-beyaz-esya-hurda-fiyatlari.html",
    "description": "Buzdolabı, çamaşır makinesi, fırın, kombi ve klima hurdası için güncel adet fiyatı ve cihaz bazında skala.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -2186,7 +2194,7 @@
    "@type": "Service",
    "name": "Beyaz eşya hurdası alımı",
    "serviceType": "Beyaz eşya hurdası alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 adet beyaz eşya hurdası 500 TL alınıyor; 5 sınıfın hepsinde fiyat aynı.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 adet beyaz eşya hurdası 500 TL alınıyor; 5 sınıfın hepsinde fiyat aynı.",
    "url": "https://bursahurdacipolat.com.tr/bursa-beyaz-esya-hurda-fiyatlari.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -2268,7 +2276,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-beyaz-esya-hurda-fiyatlari.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -2782,7 +2790,7 @@
    "name": "Bursa Çinko Hurda Fiyatları",
    "url": "https://bursahurdacipolat.com.tr/bursa-cinko-hurda-fiyatlari.html",
    "description": "Çinko oluk, levha, zamak döküm ve karışık çinko için güncel kilogram fiyatı ve sınıf skalası.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -2796,7 +2804,7 @@
    "@type": "Service",
    "name": "Çinko hurda alımı",
    "serviceType": "Çinko hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo çinko hurdası 90 TL alınıyor; 4 sınıfın hepsinde fiyat aynı.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo çinko hurdası 90 TL alınıyor; 4 sınıfın hepsinde fiyat aynı.",
    "url": "https://bursahurdacipolat.com.tr/bursa-cinko-hurda-fiyatlari.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -2878,7 +2886,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-cinko-hurda-fiyatlari.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -3212,7 +3220,7 @@
    "name": "Bursa Demir Hurda Fiyatı",
    "url": "https://bursahurdacipolat.com.tr/bursa-demir-hurda-fiyatlari.html",
    "description": "Ağır demir, sac, döküm, inşaat demiri ve talaş için güncel kilogram fiyatı, sınıf skalası ve fiyatı etkileyen unsurlar.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -3226,7 +3234,7 @@
    "@type": "Service",
    "name": "Demir hurda alımı",
    "serviceType": "Demir hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo demir hurdası 13–16 TL arasında alınıyor: DKP hurda 16 TL/kg, bonus demir 16 TL/kg, demir talaşı ve kesinti 13 TL/kg.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo demir hurdası 13–16 TL arasında alınıyor: DKP hurda 16 TL/kg, bonus demir 16 TL/kg, demir talaşı ve kesinti 13 TL/kg.",
    "url": "https://bursahurdacipolat.com.tr/bursa-demir-hurda-fiyatlari.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -3308,7 +3316,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-demir-hurda-fiyatlari.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -3353,7 +3361,7 @@
      "name": "Demir hurda fiyatı ne kadar?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ağır demir, hafif sac, döküm, inşaat demiri ve talaş için güncel kilogram fiyatları bu sayfadaki skalada, güncelleme tarihiyle yer alır. Kesin rakamı ise hurdanın fotoğrafını ya da tartısını gördükten sonra netleştiriyoruz."
+      "text": "Ağır demir 15,50 TL/kg, hafif demir 14,50 TL/kg, döküm 15 TL/kg, inşaat demiri 14,50 TL/kg, talaş 13 TL/kg (30 Kasım 2026). Kesin rakamı ise hurdanın fotoğrafını ya da tartısını gördükten sonra netleştiriyoruz."
      }
     },
     {
@@ -3401,7 +3409,7 @@
      "name": "İnşaat demiri hurdasının kilosu ne kadar?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "İnşaat demirini skaladaki kendi satırından değerlendiriyoruz. Üzerindeki beton ve tel ne kadar temizlenirse tartılan ağırlığın tamamı demir sayılır; betonlu demirde ise ağırlıktan düşüm yapıyoruz."
+      "text": "İnşaat demiri 14,50 TL/kg (30 Kasım 2026). Üzerindeki beton ve tel ne kadar temizlenirse tartılan ağırlığın tamamı demir sayılır; betonlu demirde ise ağırlıktan düşüm yapıyoruz."
      }
     },
     {
@@ -3428,7 +3436,7 @@
    "name": "Bursa Döküm Hurdası Alan Yer ve Güncel Fiyat",
    "url": "https://bursahurdacipolat.com.tr/bursa-dokum-hurdasi-alan.html",
    "description": "Bursa döküm hurdasını kim alır, radyatör, makine gövdesi ve soba için güncel kilogram fiyatı; dökümü tanıma, sökme ve taşıma.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -3442,7 +3450,7 @@
    "@type": "Service",
    "name": "Döküm (pik) hurda alımı",
    "serviceType": "Döküm (pik) hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo döküm hurdası 14–15 TL arasında alınıyor: döküm radyatör (dilimli petek) 15 TL/kg, makine gövdesi ve tezgah ayağı 15 TL/kg, döküm soba ve kazan 14 TL/kg, özel mülk döküm kapak ve ızgaralar 14 TL/kg.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo döküm hurdası 14–15 TL arasında alınıyor: döküm radyatör (dilimli petek) 15 TL/kg, makine gövdesi ve tezgah ayağı 15 TL/kg, döküm soba ve kazan 14 TL/kg, özel mülk döküm kapak ve ızgaralar 14 TL/kg.",
    "url": "https://bursahurdacipolat.com.tr/bursa-dokum-hurdasi-alan.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -3524,7 +3532,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-dokum-hurdasi-alan.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -5618,7 +5626,7 @@
    "name": "Bursa Kablo Hurdası Alan Yer ve Güncel Fiyat",
    "url": "https://bursahurdacipolat.com.tr/bursa-kablo-hurdasi-alan.html",
    "description": "Kablo hurdasını Bursa'da kim alır, kablo sınıfları ve güncel kilogram fiyatı; satmadan önce hazırlık, şantiye ve işletmeler için düzenli çalışma.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -5632,7 +5640,7 @@
    "@type": "Service",
    "name": "Kablo hurdası alımı",
    "serviceType": "Kablo hurdası alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo kablo hurdası 90–500 TL arasında alınıyor: kalın enerji kablosu 350–500 TL/kg, ev tesisat kablosu 300–500 TL/kg, ince sinyal ve data kablosu 180–500 TL/kg, alüminyum iletkenli kablo 90–500 TL/kg.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo kablo hurdası 90–500 TL arasında alınıyor: kalın enerji kablosu 350–500 TL/kg, ev tesisat kablosu 300–500 TL/kg, ince sinyal ve data kablosu 180–500 TL/kg, alüminyum iletkenli kablo 90–500 TL/kg.",
    "url": "https://bursahurdacipolat.com.tr/bursa-kablo-hurdasi-alan.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -5714,7 +5722,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-kablo-hurdasi-alan.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -7038,7 +7046,7 @@
    "name": "Bursa Krom (Paslanmaz) Hurda Fiyatları",
    "url": "https://bursahurdacipolat.com.tr/bursa-krom-hurda-fiyatlari.html",
    "description": "Paslanmaz levha, mutfak ekipmanı, boru ve talaş için güncel kilogram fiyatı; kromu demir ve alüminyumdan ayırma.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -7052,7 +7060,7 @@
    "@type": "Service",
    "name": "Krom (paslanmaz çelik) hurda alımı",
    "serviceType": "Krom (paslanmaz çelik) hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo krom (paslanmaz) hurdası 45–55 TL arasında alınıyor: paslanmaz levha ve sac 55 TL/kg, paslanmaz boru ve profil 55 TL/kg, mutfak ekipmanı (tezgah, evye) 50 TL/kg, paslanmaz talaş 45 TL/kg.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo krom (paslanmaz) hurdası 45–55 TL arasında alınıyor: paslanmaz levha ve sac 55 TL/kg, paslanmaz boru ve profil 55 TL/kg, mutfak ekipmanı (tezgah, evye) 50 TL/kg, paslanmaz talaş 45 TL/kg.",
    "url": "https://bursahurdacipolat.com.tr/bursa-krom-hurda-fiyatlari.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -7134,7 +7142,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-krom-hurda-fiyatlari.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -7318,7 +7326,7 @@
    "name": "Bursa Kurşun Hurdası Alan Yer ve Güncel Fiyat",
    "url": "https://bursahurdacipolat.com.tr/bursa-kursun-hurdasi-alan.html",
    "description": "Kurşun hurdasını Bursa'da kim alır, levha, boru ve balans ağırlığı için güncel kilogram fiyatı; kurşunu tanıma, güvenle saklama ve taşıma.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -7332,7 +7340,7 @@
    "@type": "Service",
    "name": "Kurşun hurda alımı",
    "serviceType": "Kurşun hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo kurşun hurdası 72 TL alınıyor; 4 sınıfın hepsinde fiyat aynı.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo kurşun hurdası 72 TL alınıyor; 4 sınıfın hepsinde fiyat aynı.",
    "url": "https://bursahurdacipolat.com.tr/bursa-kursun-hurdasi-alan.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -7414,7 +7422,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-kursun-hurdasi-alan.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -8750,7 +8758,7 @@
    "name": "Bursa Sarı (Pirinç) Hurdası Alan Yer ve Güncel Fiyat",
    "url": "https://bursahurdacipolat.com.tr/bursa-sari-hurdasi-alan.html",
    "description": "Bursa sarı (pirinç) hurdasını kim alır, musluk, vana ve talaş için güncel kilogram fiyatı; sarıyı bakırdan ayırma ve satmadan önce hazırlık.",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "inLanguage": "tr-TR",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -8764,7 +8772,7 @@
    "@type": "Service",
    "name": "Sarı (pirinç) hurda alımı",
    "serviceType": "Sarı (pirinç) hurda alımı",
-   "description": "28 Kasım 2026 itibarıyla Bursa'da 1 kilo sarı (pirinç) hurdası 280–360 TL arasında alınıyor: kızıl sarı 360 TL/kg, musluk ve batarya 300 TL/kg, pirinç talaşı 280 TL/kg.",
+   "description": "30 Kasım 2026 itibarıyla Bursa'da 1 kilo sarı (pirinç) hurdası 280–360 TL arasında alınıyor: kızıl sarı 360 TL/kg, musluk ve batarya 300 TL/kg, pirinç talaşı 280 TL/kg.",
    "url": "https://bursahurdacipolat.com.tr/bursa-sari-hurdasi-alan.html",
    "provider": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
@@ -8846,7 +8854,7 @@
    "offers": {
     "@type": "Offer",
     "priceCurrency": "TRY",
-    "validFrom": "2026-11-28",
+    "validFrom": "2026-11-30",
     "url": "https://bursahurdacipolat.com.tr/bursa-sari-hurdasi-alan.html",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
@@ -8947,7 +8955,7 @@
      "name": "Sarı pirinç hurdasının kilosu ne kadar?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sarı hurdayı musluk, vana, talaş ve karışık sarı olarak ayrı satırlarda değerlendiriyoruz. Güncel kilogram fiyatı bu sayfadaki skalada, güncelleme tarihiyle birlikte yer alır."
+      "text": "Musluk ve batarya 300 TL/kg, vana ve rakor 300 TL/kg, karışık sarı 290 TL/kg, pirinç talaşı 280 TL/kg, kızıl sarı 360 TL/kg (30 Kasım 2026)."
      }
     },
     {
@@ -9757,7 +9765,7 @@
    "@type": "WebPage",
    "name": "Bursa hurda fiyatları",
    "url": "https://bursahurdacipolat.com.tr/fiyat-listesi.html",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-11-30",
    "about": {
     "@id": "https://bursahurdacipolat.com.tr/#isletme"
    }
@@ -10610,7 +10618,7 @@
      "name": "Hurda kombi ne kadar eder?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Değeri büyük ölçüde eşanjörün cinsine ve cihazın eksiksiz olmasına bağlıdır. Fotoğraf gönderirseniz yaklaşık bir aralık söyleriz."
+      "text": "Listemizde başlangıç fiyatı 500 TL/adet (30 Kasım 2026). Kesin değer eşanjörün cinsine ve cihazın eksiksiz olmasına bağlıdır. Fotoğraf gönderirseniz yaklaşık bir aralık söyleriz."
      }
     },
     {
