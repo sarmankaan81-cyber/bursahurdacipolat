@@ -1,6 +1,6 @@
 {
   "_aciklama": "Fiyatı değiştirmek için ilgili 'fiyat' alanlarını (ana satır ve 'alt' sınıflar) ve 'guncelleme' tarihini düzenleyin. Yayındaki sitede bu dosya /fiyatlar.json olarak durur; orada düzenlemek de sayfaları günceller.",
-  "guncelleme": "2026-11-30",
+  "guncelleme": "2026-12-18",
   "birim": "kg",
   "para": "TL",
   "not": "Fiyatlar hurdanın cinsine, temizliğine ve miktarına göre değişebilir; bu yüzden kesin fiyatı hurdanın fotoğrafını ya da kendisini gördükten sonra belirliyoruz.",
@@ -8,42 +8,42 @@
     {
       "key": "demir",
       "ad": "Demir hurdası",
-      "fiyat": 15,
+      "fiyat": 15.5,
       "alt": [
         {
           "key": "agir",
           "ad": "Ağır demir (kalın profil, kiriş)",
-          "fiyat": 15.5
+          "fiyat": 16
         },
         {
           "key": "hafif",
           "ad": "Hafif demir (ince sac)",
-          "fiyat": 14.5
+          "fiyat": 15
         },
         {
           "key": "dokum",
           "ad": "Döküm demir",
-          "fiyat": 15
+          "fiyat": 15.5
         },
         {
           "key": "insaat",
           "ad": "İnşaat demiri",
-          "fiyat": 14.5
+          "fiyat": 15
         },
         {
           "key": "talas",
           "ad": "Demir talaşı ve kesinti",
-          "fiyat": 13
+          "fiyat": 13.5
         },
         {
           "key": "dkp",
           "ad": "DKP hurda",
-          "fiyat": 16
+          "fiyat": 16.5
         },
         {
           "key": "bonus",
           "ad": "Bonus demir",
-          "fiyat": 16
+          "fiyat": 16.5
         }
       ]
     },
@@ -73,42 +73,42 @@
     {
       "key": "aluminyum",
       "ad": "Alüminyum hurdası",
-      "fiyat": 120,
+      "fiyat": 110,
       "alt": [
         {
           "key": "profil",
           "ad": "Profil (doğrama)",
-          "fiyat": 130
+          "fiyat": 120
         },
         {
           "key": "levha",
           "ad": "Levha ve sac",
-          "fiyat": 120
+          "fiyat": 110
         },
         {
           "key": "dokum",
           "ad": "Döküm alüminyum",
-          "fiyat": 110
+          "fiyat": 100
         },
         {
           "key": "jant",
           "ad": "Alüminyum jant",
-          "fiyat": 135
+          "fiyat": 125
         },
         {
           "key": "mutfak",
           "ad": "Mutfak alüminyumu",
-          "fiyat": 105
+          "fiyat": 96
         },
         {
           "key": "kutu",
           "ad": "İçecek kutusu",
-          "fiyat": 90
+          "fiyat": 83
         },
         {
           "key": "talas",
           "ad": "Alüminyum talaşı",
-          "fiyat": 80
+          "fiyat": 73
         }
       ]
     },
